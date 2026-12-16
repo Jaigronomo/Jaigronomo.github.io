@@ -50,10 +50,12 @@
   header .right button.primary{background:var(--brass);color:#1a130a;border-color:var(--brass);font-weight:600;}
   header .right button.dl{background:#1c5a52;color:#e8fffa;border-color:#2c8a92;}
   header .right button{font-size:13px;padding:6px 12px;}
+  header .right a.cv{font-family:var(--mono);font-size:12px;color:var(--muted);text-decoration:none;border:1px solid var(--line);border-radius:18px;padding:6px 11px;white-space:nowrap;opacity:.85;}
+  header .right a.cv:hover{color:#fff;border-color:var(--brass-dk);opacity:1;}
 </style></head><body>
 <header>
   <span class="brand"><img id="logo" alt="">Simulación de respuesta de fauna acuática en Izabal</span>
-  <div class="right"><button id="skipBtn" class="primary" title="Pasar directo a la configuración de la partida">Saltar introducción ▸</button><button id="cartasBtn">Cartas</button><button id="arteBtn">Arte</button><button id="datosBtn" title="Partidas guardadas y comparación con la simulación">Datos</button><button id="xlsxBtn" class="dl" title="Descargar todas las partidas guardadas en un archivo de Excel">⬇ Excel</button><button id="reloadBtn" title="Volver a empezar desde la introducción">↻ reiniciar</button><button id="estadoBtn">ⓘ acerca de</button></div>
+  <div class="right"><a class="cv" id="cvLink" href="https://jaigronomo.github.io/" target="_blank" rel="noopener" title="Conoce al autor del juego (su CV) · Meet the game's author (his CV)">Autor · Author ↗</a><button id="skipBtn" class="primary" title="Pasar directo a la configuración de la partida">Saltar introducción ▸</button><button id="cartasBtn">Cartas</button><button id="arteBtn">Arte</button><button id="datosBtn" title="Partidas guardadas y comparación con la simulación">Datos</button><button id="xlsxBtn" class="dl" title="Descargar todas las partidas guardadas en un archivo de Excel">⬇ Excel</button><button id="reloadBtn" title="Volver a empezar desde la introducción">↻ reiniciar</button><button id="estadoBtn">ⓘ acerca de</button></div>
 </header>
 <main>
   <div class="screen" id="s-intro"><iframe id="f-intro" data-doc="<!DOCTYPE html>
